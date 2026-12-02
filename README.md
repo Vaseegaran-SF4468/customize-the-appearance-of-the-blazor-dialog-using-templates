@@ -40,19 +40,27 @@ This sample demonstrates how to customize the appearance of a Syncfusion [Blazor
 
 **Visual Studio Code**
 
-1. Open the repository folder.
-2. Navigate to the project root directory.
+1. Open the repository folder in Visual Studio Code.
+2. Open the integrated terminal.
+3. Navigate to the `Server` project directory:
+
+```bash
+cd Server 
+```
+
+4. Restore project dependencies:
 
 ```bash
 dotnet restore
+```
+
+5. Run the application:
+
+```bash
 dotnet run
 ```
 
-3. Open the local URL displayed in the application output window after startup.
-
-## Project Structure
-
-- `Client/Pages/Index.razor` - Main sample page demonstrating a customized `SfDialog` using `DialogTemplates`, including custom header, content, footer, `SfTextBox`, and `SfButton` integration.
+6. Open the local URL displayed in the terminal after the application starts.
 
 ## Support and Feedback
 
